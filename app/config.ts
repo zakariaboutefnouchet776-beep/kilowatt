@@ -20,10 +20,10 @@ export const STRIPE_LINKS = {
   yearly: "https://buy.stripe.com/eVqfZa1Jx2xXazif9na3u01" as string | null,
 };
 
-// Audit de facture d'énergie : paiement unique, rendu sous 24 h, remboursé si aucune économie.
+// Audit de facture d'énergie : 100 % gratuit pour le client, rendu sous 24 h.
+// Si une économie existe, mise en relation gratuite avec un courtier en énergie partenaire
+// (Kilowatt est rémunéré par le courtier quand un contrat est signé).
 export const AUDIT = {
-  link: "https://buy.stripe.com/fZu6oA3RF5K9cHqgdra3u02" as string | null,
-  priceLabel: "19 €",
   delay: "24 h",
 };
 

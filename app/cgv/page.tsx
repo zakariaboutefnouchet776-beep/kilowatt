@@ -20,7 +20,7 @@ export default function Cgv() {
   const yearly = PLANS.find((p) => p.id === "yearly")!;
 
   return (
-    <LegalLayout title="Conditions générales de vente" updated="25 novembre 2026">
+    <LegalLayout title="Conditions générales de vente" updated="28 novembre 2026">
       <h2>1. Vendeur</h2>
       <p>
         Le service est proposé par{" "}
@@ -44,9 +44,12 @@ export default function Cgv() {
         <Field value={PUBLISHER.email} label="e-mail de contact" /> et reçoit
         gratuitement, sous {AUDIT.delay}, un diagnostic indiquant si une
         économie est possible et son montant annuel estimé. Ce diagnostic est
-        sans engagement. S&apos;il le souhaite, le client peut ensuite commander
-        le plan détaillé (offre conseillée et marche à suivre pour changer de
-        fournisseur), livré sous {AUDIT.delay} après le paiement.
+        gratuit et sans engagement. Si le client le souhaite et donne son
+        accord, Kilowatt transmet ses coordonnées à un courtier en énergie
+        partenaire, qui le conseille et gère gratuitement son éventuel
+        changement de contrat. Kilowatt peut être rémunéré par ce courtier
+        lorsqu&apos;un contrat est signé ; cette rémunération ne modifie pas le
+        prix payé par le client.
       </p>
 
       <h2>3. Prix</h2>
@@ -58,8 +61,7 @@ export default function Cgv() {
           Formule annuelle : {yearly.priceLabel} {yearly.period}.
         </li>
         <li>
-          Diagnostic de facture : gratuit. Plan détaillé :{" "}
-          {AUDIT.priceLabel}, paiement unique.
+          Audit de facture et mise en relation avec un courtier : gratuits.
         </li>
       </ul>
       <p>
@@ -94,15 +96,6 @@ export default function Cgv() {
         de paiement utilisé. Ce délai de {GUARANTEE_DAYS} jours correspond au
         droit de rétractation prévu pour les consommateurs en cas de vente à
         distance.
-      </p>
-      <p>
-        Audit de facture : si l&apos;audit ne trouve aucune économie possible,
-        il est remboursé intégralement sous {REFUND_DELAY}. En demandant que
-        l&apos;audit soit réalisé dans le délai de {AUDIT.delay}, le client
-        accepte que la prestation commence avant la fin du délai de
-        rétractation ; une fois l&apos;audit entièrement livré, le droit de
-        rétractation ne s&apos;applique plus, la garantie « aucune économie =
-        remboursé » restant valable.
       </p>
 
       <h2>7. Limites du service</h2>

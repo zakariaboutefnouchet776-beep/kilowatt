@@ -26,14 +26,14 @@ export function AuditOffer({ compact = false }: { compact?: boolean }) {
             une économie est possible et combien elle représente par an.
           </li>
           <li>
-            3. Si vous voulez le plan détaillé (offre moins chère et marche à
-            suivre pour changer, sans coupure) : {AUDIT.priceLabel}, une seule
-            fois.
+            3. Si vous souhaitez changer de contrat, je vous mets en relation
+            avec un courtier en énergie partenaire, qui s&apos;occupe de toutes
+            les démarches, sans coupure de courant.
           </li>
         </ul>
       )}
       <p className="mt-4 text-sm font-bold text-green-800">
-        Aucune économie trouvée ? Vous ne payez rien.
+        100 % gratuit pour vous, sans engagement.
       </p>
       {PUBLISHER.email ? (
         <a
@@ -44,18 +44,9 @@ export function AuditOffer({ compact = false }: { compact?: boolean }) {
         </a>
       ) : null}
       <p className="mt-3 text-xs text-stone-500">
-        Ou par e-mail à <strong>{PUBLISHER.email}</strong>.
-        {AUDIT.link ? (
-          <>
-            {" "}
-            Déjà reçu votre diagnostic ?{" "}
-            <a href={AUDIT.link} className="underline">
-              Commander le plan détaillé ({AUDIT.priceLabel})
-            </a>
-            .
-          </>
-        ) : null}{" "}
-        {PUBLISHER.vat}.
+        Ou par e-mail à <strong>{PUBLISHER.email}</strong>. Kilowatt est
+        rémunéré par le courtier partenaire uniquement si vous signez un
+        nouveau contrat ; votre prix reste le même.
       </p>
     </div>
   );

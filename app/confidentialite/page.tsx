@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function Confidentialite() {
   return (
-    <LegalLayout title="Politique de confidentialité" updated="24 novembre 2026">
+    <LegalLayout title="Politique de confidentialité" updated="28 novembre 2026">
       <h2>Qui est responsable de tes données</h2>
       <p>
         <Field value={PUBLISHER.name} label="nom ou raison sociale" />,{" "}
@@ -35,6 +35,11 @@ export default function Confidentialite() {
           numéro de carte est traité uniquement par Stripe : Kilowatt ne le voit
           pas.
         </li>
+        <li>
+          Pour l&apos;audit de facture : la facture que tu envoies par e-mail
+          et tes coordonnées professionnelles (nom du commerce, nom, e-mail,
+          téléphone si tu le donnes).
+        </li>
       </ul>
 
       <h2>Pourquoi, et sur quelle base</h2>
@@ -58,10 +63,15 @@ export default function Confidentialite() {
         <li>Supabase : stockage des réponses et des e-mails, en Europe.</li>
         <li>Stripe : paiement et gestion de l&apos;abonnement.</li>
         <li>Vercel : hébergement du site.</li>
+        <li>
+          Un courtier en énergie partenaire : uniquement si tu demandes à être
+          accompagné pour changer de contrat, et seulement avec ton accord
+          explicite (coordonnées et facture).
+        </li>
       </ul>
       <p>
-        Nous ne vendons pas tes données et ne les transmettons pas à des
-        fournisseurs d&apos;énergie sans ton accord.
+        Nous ne vendons pas tes données et ne les transmettons ni à des
+        fournisseurs d&apos;énergie ni à des courtiers sans ton accord.
       </p>
 
       <h2>Durée de conservation</h2>
