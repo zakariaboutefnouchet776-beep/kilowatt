@@ -52,9 +52,10 @@ export default function MentionsLegales() {
         sur un contrat d&apos;électricité ou de gaz, et un service de
         surveillance des offres. Pour les commerçants et petits locaux
         professionnels, Kilowatt propose aussi une vérification gratuite de
-        facture et, sur demande, une mise en relation avec un courtier en
-        énergie partenaire ; dans ce cas, Kilowatt peut être rémunéré par ce
-        courtier si un nouveau contrat est signé, sans frais pour le client.
+        facture. Le site présente aussi des fournisseurs d&apos;énergie ;
+        certains liens sont des liens partenaires (affiliation) : Kilowatt
+        peut être rémunéré par le fournisseur si un contrat est souscrit via
+        ces liens, sans frais pour le client.
         Kilowatt n&apos;est pas un fournisseur d&apos;énergie et ne conclut
         aucun contrat d&apos;énergie à ta place. Les montants affichés sont
         des estimations, pas des offres fermes.

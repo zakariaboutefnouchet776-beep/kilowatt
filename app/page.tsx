@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { Footer } from "./Footer";
 import { Paywall } from "./Paywall";
 import { AuditOffer } from "./AuditOffer";
+import { ProviderCompare } from "./ProviderCompare";
 
 const SUPABASE_URL = "https://mfhwrokeslqdbbkczbdv.supabase.co";
 const SUPABASE_KEY = "sb_publishable_jdtI2oVIdZrBdQlFHOoXlQ_nIpNtsWU";
@@ -257,6 +258,7 @@ export default function Home() {
               pro qui n&apos;ont jamais changé de contrat.
             </p>
             <AuditOffer />
+            <ProviderCompare />
           </section>
         )}
 
@@ -365,6 +367,8 @@ export default function Home() {
             </div>
 
             <AuditOffer compact />
+
+            <ProviderCompare />
 
             <Paywall low={result.low} high={result.high} />
 

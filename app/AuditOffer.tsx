@@ -26,9 +26,9 @@ export function AuditOffer({ compact = false }: { compact?: boolean }) {
             une économie est possible et combien elle représente par an.
           </li>
           <li>
-            3. Si vous souhaitez changer de contrat, je vous mets en relation
-            avec un courtier en énergie partenaire, qui s&apos;occupe de toutes
-            les démarches, sans coupure de courant.
+            3. Si vous souhaitez changer de contrat, je vous envoie le lien de
+            l&apos;offre adaptée : vous souscrivez en ligne en quelques
+            minutes, sans coupure de courant.
           </li>
         </ul>
       )}
@@ -44,9 +44,9 @@ export function AuditOffer({ compact = false }: { compact?: boolean }) {
         </a>
       ) : null}
       <p className="mt-3 text-xs text-stone-500">
-        Ou par e-mail à <strong>{PUBLISHER.email}</strong>. Kilowatt est
-        rémunéré par le courtier partenaire uniquement si vous signez un
-        nouveau contrat ; votre prix reste le même.
+        Ou par e-mail à <strong>{PUBLISHER.email}</strong>. Kilowatt peut
+        être rémunéré par le fournisseur (lien partenaire) uniquement si vous
+        signez un nouveau contrat ; votre prix reste le même.
       </p>
     </div>
   );

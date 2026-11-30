@@ -21,11 +21,47 @@ export const STRIPE_LINKS = {
 };
 
 // Audit de facture d'énergie : 100 % gratuit pour le client, rendu sous 24 h.
-// Si une économie existe, mise en relation gratuite avec un courtier en énergie partenaire
-// (Kilowatt est rémunéré par le courtier quand un contrat est signé).
+// Si une économie existe, le client reçoit un lien pour souscrire en ligne chez un fournisseur.
+// Certains liens sont des liens partenaires (affiliation Awin / Daisycon) : Kilowatt peut être
+// rémunéré par le fournisseur, sans surcoût pour le client.
 export const AUDIT = {
   delay: "24 h",
 };
+
+// Fournisseurs affichés dans « Comparer les fournisseurs ».
+// Remplacer `url` par le lien d'affiliation (Awin / Daisycon) dès qu'il est disponible
+// et passer `affiliate` à true.
+export const PARTNERS: {
+  name: string;
+  energies: string;
+  pitch: string;
+  url: string;
+  affiliate: boolean;
+}[] = [
+  {
+    name: "Plenitude",
+    energies: "Électricité · Gaz",
+    pitch: "Fournisseur alternatif (groupe Eni). Offres à prix fixe, souscription 100 % en ligne.",
+    url: "https://eniplenitude.fr",
+    affiliate: false,
+  },
+  {
+    name: "Ohm Énergie",
+    energies: "Électricité",
+    pitch: "Fournisseur alternatif français, offres indexées ou fixes, souscription en ligne.",
+    url: "https://www.ohm-energie.com",
+    affiliate: false,
+  },
+  {
+    name: "ENGIE",
+    energies: "Électricité · Gaz",
+    pitch: "Fournisseur historique du gaz en France, offres de marché pour particuliers et pros.",
+    url: "https://particuliers.engie.fr",
+    affiliate: false,
+  },
+];
+
+export const OFFICIAL_COMPARATOR = "https://comparateur-offres.energie-info.fr";
 
 export const GUARANTEE_DAYS = 14;
 export const REFUND_DELAY = "5 jours ouvrés";

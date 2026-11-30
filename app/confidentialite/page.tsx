@@ -64,14 +64,16 @@ export default function Confidentialite() {
         <li>Stripe : paiement et gestion de l&apos;abonnement.</li>
         <li>Vercel : hébergement du site.</li>
         <li>
-          Un courtier en énergie partenaire : uniquement si tu demandes à être
-          accompagné pour changer de contrat, et seulement avec ton accord
-          explicite (coordonnées et facture).
+          Plateformes d&apos;affiliation (Awin, Daisycon) : si tu cliques sur
+          un lien partenaire vers un fournisseur, elles enregistrent ce clic
+          pour attribuer une éventuelle souscription. Kilowatt ne leur
+          transmet ni ta facture ni ton e-mail.
         </li>
       </ul>
       <p>
-        Nous ne vendons pas tes données et ne les transmettons ni à des
-        fournisseurs d&apos;énergie ni à des courtiers sans ton accord.
+        Nous ne vendons pas tes données et ne transmettons pas ta facture ni
+        tes coordonnées à des fournisseurs d&apos;énergie : c&apos;est toi qui
+        souscris directement chez eux si tu le souhaites.
       </p>
 
       <h2>Durée de conservation</h2>

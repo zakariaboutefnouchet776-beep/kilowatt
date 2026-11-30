@@ -44,12 +44,12 @@ export default function Cgv() {
         <Field value={PUBLISHER.email} label="e-mail de contact" /> et reçoit
         gratuitement, sous {AUDIT.delay}, un diagnostic indiquant si une
         économie est possible et son montant annuel estimé. Ce diagnostic est
-        gratuit et sans engagement. Si le client le souhaite et donne son
-        accord, Kilowatt transmet ses coordonnées à un courtier en énergie
-        partenaire, qui le conseille et gère gratuitement son éventuel
-        changement de contrat. Kilowatt peut être rémunéré par ce courtier
-        lorsqu&apos;un contrat est signé ; cette rémunération ne modifie pas le
-        prix payé par le client.
+        gratuit et sans engagement. Si le client souhaite changer de contrat,
+        Kilowatt lui indique une offre et le lien pour la souscrire lui-même en
+        ligne auprès du fournisseur. Certains de ces liens sont des liens
+        partenaires : Kilowatt peut être rémunéré par le fournisseur
+        lorsqu&apos;un contrat est souscrit ; cette rémunération ne modifie pas
+        le prix payé par le client.
       </p>
 
       <h2>3. Prix</h2>
@@ -61,7 +61,8 @@ export default function Cgv() {
           Formule annuelle : {yearly.priceLabel} {yearly.period}.
         </li>
         <li>
-          Audit de facture et mise en relation avec un courtier : gratuits.
+          Audit de facture et liens vers les offres des fournisseurs :
+          gratuits.
         </li>
       </ul>
       <p>
