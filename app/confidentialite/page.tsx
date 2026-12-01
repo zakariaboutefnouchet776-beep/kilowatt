@@ -64,6 +64,10 @@ export default function Confidentialite() {
         <li>Stripe : paiement et gestion de l&apos;abonnement.</li>
         <li>Vercel : hébergement du site.</li>
         <li>
+          PostHog : mesure d&apos;audience anonyme (pages vues), hébergée en
+          Europe, adresses IP anonymisées.
+        </li>
+        <li>
           Plateformes d&apos;affiliation (Awin, Daisycon) : si tu cliques sur
           un lien partenaire vers un fournisseur, elles enregistrent ce clic
           pour attribuer une éventuelle souscription. Kilowatt ne leur
@@ -86,9 +90,10 @@ export default function Confidentialite() {
 
       <h2>Cookies et mesure d&apos;audience</h2>
       <p>
-        Le site n&apos;utilise aucun cookie publicitaire et n&apos;installe pas
-        de traceur de mesure d&apos;audience à ce jour. Si cela change, cette
-        page sera mise à jour avant.
+        Le site n&apos;utilise aucun cookie publicitaire. Il mesure son
+        audience avec PostHog (hébergé en Europe) de façon anonyme : aucun
+        cookie ni stockage sur ton appareil, adresses IP anonymisées, et les
+        données servent uniquement à savoir quelles pages sont consultées.
       </p>
 
       <h2>Tes droits</h2>

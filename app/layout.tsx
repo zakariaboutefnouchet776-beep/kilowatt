@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import PostHog from "./PostHog";
 
 export const metadata: Metadata = {
   title: "Kilowatt — combien te coûte ton contrat d'énergie de trop ?",
@@ -14,7 +15,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fr">
-      <body className="font-sans antialiased">{children}</body>
+      <body className="font-sans antialiased">
+        {children}
+        <PostHog />
+      </body>
     </html>
   );
 }
